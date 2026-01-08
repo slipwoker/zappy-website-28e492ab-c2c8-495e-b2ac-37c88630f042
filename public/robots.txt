@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://okoloplar-28e492ab.zappy5.app/sitemap.xml

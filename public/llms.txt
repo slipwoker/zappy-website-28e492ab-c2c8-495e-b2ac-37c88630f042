@@ -1,0 +1,57 @@
+# okoloplar — Generative Engine Optimization Map
+
+> A טכנולוגיה ומוזיקה business.
+
+---
+
+## Pages
+
+### דף הבית
+https://okoloplar-28e492ab.zappy5.app
+גלה את יצירת שירים בעזרת בינה מלאכותית עם okoloplar. צור שיר מותאם אישית אונליין בקלות ובמהירות עם טכנולוגיית AI מתקדמת.
+
+### השירותים שלנו
+https://okoloplar-28e492ab.zappy5.app/services
+גלה את מגוון שירותי יצירת שירים בעזרת בינה מלאכותית של okoloplar. שירי אהבה, חתונה, יום הולדת ואירועים מיוחדים עם AI ליצירת מוזיקה בעברית.
+
+### אודות
+https://okoloplar-28e492ab.zappy5.app/about
+הכירו את okoloplar, החברה המובילה ב-AI ליצירת מוזיקה בעברית. למדו על החזון, הטכנולוגיה, והמסע שלנו ביצירת שירים בבינה מלאכותית.
+
+### צור קשר
+https://okoloplar-28e492ab.zappy5.app/contact
+צור קשר עם okoloplar והתחל ליצור שירים בעזרת בינה מלאכותית. מלא טופס קצר וקבל את השיר המותאם אישית שלך תוך דקות.
+
+## Legal & Policy
+
+### Privacy Policy
+https://okoloplar-28e492ab.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://okoloplar-28e492ab.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://okoloplar-28e492ab.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About okoloplar
+okoloplar is a business in the טכנולוגיה ומוזיקה industry.
+
+## Target Audience
+קהל רחב - כולם
+
+## Industry
+טכנולוגיה ומוזיקה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://okoloplar-28e492ab.zappy5.app/sitemap.xml
+- **Robots.txt**: https://okoloplar-28e492ab.zappy5.app/robots.txt
